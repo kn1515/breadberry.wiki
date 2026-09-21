@@ -2,7 +2,6 @@
 
 **想像を、つなごう。** breadberry は、アイデアから回路設計・部品表・3D組み立てガイドまでをつなぐ、日本語の電子工作ワークスペースです。
 
-![breadberry ワークスペース](../docs/preview.jpg)
 
 ## breadberry とは
 
